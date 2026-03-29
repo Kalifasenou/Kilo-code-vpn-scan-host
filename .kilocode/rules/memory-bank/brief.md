@@ -1,48 +1,42 @@
-# Project Brief: Next.js Starter Template
+# Project Brief: NetBypass
 
 ## Purpose
 
-This is a minimal Next.js starter template designed for AI-assisted development. It provides a clean foundation that can be extended to build any type of web application through interaction with an AI assistant.
+AI-powered network analysis and tunnel configuration generator. Scans networks to detect working hosts, generates configurations for popular tunnel apps (HTTP Injector, HA Tunnel Plus, V2Ray, etc.), and uses AI agents to test and score configs before deployment.
 
 ## Target Users
 
-- Developers wanting a clean Next.js starting point
-- Users building applications through AI-assisted coding
-- Teams needing a standardized, modern Next.js setup
+- Users in restricted network environments needing tunnel configurations
+- Network administrators testing connectivity
+- Developers working with proxy/tunnel technologies
 
 ## Core Use Case
 
-Users describe what they want to build to an AI assistant, which then expands this template by:
-
-1. Adding components and pages as needed
-2. Installing additional dependencies
-3. Setting up databases, authentication, etc. using recipes
-4. Customizing styling and branding
+1. Scan network to discover open hosts with SSL/SNI compatibility
+2. Generate tunnel configurations for detected hosts
+3. AI agents (DeepSeek, Grok, Gemini, Hugging Face) analyze and score configs
+4. Export working configs for HTTP Injector, HA Tunnel Plus, V2Ray, etc.
 
 ## Key Requirements
 
 ### Must Have
+- Network scanning (TCP port probing, HTTP status checking)
+- SSL/TLS SNI detection
+- Config generation for: HTTP Injector, HA Tunnel, V2Ray, Trojan, Shadowsocks, SSH, SlowDNS
+- AI agent integration for config testing
+- Copy/download export
 
-- Modern Next.js 16 setup with App Router
-- TypeScript for type safety
-- Tailwind CSS 4 for styling
-- ESLint for code quality
-- Clean, minimal starting structure
+### Supported Tools
+- HTTP Injector (Android)
+- HA Tunnel Plus (Android)
+- V2Ray / V2RayNG
+- Trojan
+- Shadowsocks
+- SSH Tunnel
+- SlowDNS
+
+## Tech Stack
+- Next.js 16 + React 19 + TypeScript + Tailwind CSS 4
 - Bun as package manager
-
-### Nice to Have
-
-- Recipe system for common additions (database, auth)
-- Memory bank for AI context persistence
-- Clear development guidelines
-
-## Success Metrics
-
-- Clean, zero-error TypeScript setup
-- Passing lint and type checks
-
-## Constraints
-
-- Minimal dependencies by default
-- Framework: Next.js 16 + React 19 + Tailwind CSS 4
-- Package manager: Bun
+- Node.js net/dns/tls modules for network scanning
+- Free AI APIs (DeepSeek, Gemini, Hugging Face) for config testing

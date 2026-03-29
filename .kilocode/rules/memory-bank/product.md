@@ -1,44 +1,29 @@
-# Product Context: Next.js Starter Template
+# Product Context: NetBypass
 
-## Why This Template Exists
+## Why This App Exists
 
-Starting a new Next.js project involves boilerplate setup, configuration decisions, and establishing patterns. This template provides a clean, opinionated starting point that eliminates setup friction and establishes best practices from the start. It's optimized for AI-assisted development, where an AI can quickly extend the template based on user requirements.
+Users in restricted network environments need working tunnel configurations for apps like HTTP Injector and HA Tunnel Plus. Finding working hosts and generating correct configs manually is tedious. NetBypass automates the entire process with AI validation.
 
 ## Problems It Solves
 
-1. **Setup Time**: Eliminates boilerplate configuration (TypeScript, Tailwind, ESLint)
-2. **Decision Fatigue**: Pre-made choices for tooling and patterns
-3. **AI Context**: Memory bank provides persistent context for AI assistants
-4. **Extensibility**: Recipe system for adding common features
-5. **Consistency**: Standardized project structure and conventions
+1. **Host Discovery**: Automatically scans and finds open hosts with SNI compatibility
+2. **Config Generation**: Creates ready-to-use configs for 7+ tunnel apps
+3. **Quality Assurance**: AI agents score and analyze configs before users try them
+4. **Time Savings**: One-click scan-to-config workflow
 
-## How It Should Work (User Flow)
+## User Flow
 
-1. User starts with this template
-2. User describes what they want to build to AI assistant
-3. AI adds pages, components, and features as needed
-4. AI uses recipes for common additions (database, auth)
-5. User previews changes via hot reload
-6. Iterate until satisfied
-7. Deploy
+1. Open dashboard, configure scan (targets, ports)
+2. Start scan - discovers open hosts with SSL/SNI info
+3. View results table with filtering/sorting
+4. Click a host to see generated configs
+5. Test configs with AI agents (enter API key)
+6. Copy or download working configs
+7. Import into HTTP Injector / HA Tunnel / etc.
 
-## Key User Experience Goals
+## Key UX Goals
 
-- **Zero to Feature Fast**: Get building immediately, no setup required
-- **AI-Friendly**: Memory bank and recipes make AI assistance effective
-- **Flexible Foundation**: Can become any type of application
-- **Best Practices Built-In**: TypeScript strict mode, ESLint, clean structure
-
-## What This Template Provides
-
-1. **Clean App Structure**: Single page ready for expansion
-2. **Type Safety**: Full TypeScript setup with strict mode
-3. **Modern Styling**: Tailwind CSS 4 ready to use
-4. **Code Quality**: ESLint configured
-5. **Extensibility**: Recipe system for common features
-
-## Integration Points
-
-- **Database**: Use add-database recipe for Drizzle + SQLite
-- **Styling**: Tailwind CSS pre-configured
-- **AI Assistance**: Memory bank for context persistence
+- Dark theme for developer/sysadmin users
+- Real-time progress feedback during scanning
+- AI confidence scores for quick decision-making
+- One-click copy/download for configs
